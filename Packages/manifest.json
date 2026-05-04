@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "com.mirror-networking.mirror": "https://github.com/MirrorNetworking/Mirror.git?path=Assets/Mirror",
+    "com.unity.collab-proxy": "2.0.7",
+    "com.unity.feature.development": "1.0.1",
+    "com.unity.nuget.newtonsoft-json": "3.2.1",
+    "com.unity.ugui": "2.0.0",
+    "jp.hadashikick.vcontainer": "https://github.com/hadashiA/VContainer.git?path=VContainer/Assets/VContainer",
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.modules.particlesystem": "1.0.0",
+    "com.unity.modules.terrain": "1.0.0"
+  }
+}
